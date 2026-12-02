@@ -2,6 +2,8 @@
 #if COMPONENT_TOOLS_ESP32
 #include "tools_esp32.h"
 #include "esp_mac.h"
+#include "esp_heap_caps.h"
+#include "esp_system.h"
 
 namespace tools_esp32 {
 

@@ -1,6 +1,7 @@
 #include "../_config/_config.h"
 #if COMPONENT_TOOLS_ESP32
 #include "tools_esp32.h"
+#include "esp_clk_tree.h"
 #include "esp_mac.h"
 #include "esp_heap_caps.h"
 #include "esp_system.h"
